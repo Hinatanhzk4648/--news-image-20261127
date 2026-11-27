@@ -1,0 +1,7 @@
+# local virtualenv used to run the checks
+.venv/
+__pycache__/
+*.pyc
+# the entry is drawn, not shipped; main.py regenerates it
+entry-local.png
+.DS_Store
